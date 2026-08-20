@@ -23,9 +23,12 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 ---
 
 ## 🏁 2. Requisitos y Restricciones de Diseño 🏁
-* **Restricciones de Hardware:** Emplear un microcontrolador como sistema embebido (e.g., ESP32, Arduino, Intel Galileo)[cite: 1]. NO se permite el uso de Raspberry Pi[cite: 1].
-* **Notificación “in situ”:** Debe incluir una alarma física y visualización de variables en tiempo real sin el uso de una red de comunicaciones ni tecnologías físicas de comunicaciones[cite: 1].
-* **Matriz de Diseño:** Se deben identificar y documentar restricciones técnicas, económicas, regulatorias, de espacio, escalabilidad y temporales[cite: 1].
+### Restricciones de Hardware
+* Emplear un microcontrolador como sistema embebido (e.g., ESP32, Arduino, Intel Galileo)[cite: 1]. NO se permite el uso de Raspberry Pi[cite: 1].
+### Notificación In-Site
+* Debe incluir una alarma física y visualización de variables en tiempo real sin el uso de una red de comunicaciones ni tecnologías físicas de comunicaciones[cite: 1].
+### Matriz de Diseño
+* Se deben identificar y documentar restricciones técnicas, económicas, regulatorias, de espacio, escalabilidad y temporales[cite: 1].
 
 ---
 
