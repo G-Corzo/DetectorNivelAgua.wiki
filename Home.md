@@ -69,7 +69,7 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 * **Referencias:** [Incluir aquí la bibliografía utilizada][cite: 1].
 
 ## 9. Anexos y Enlaces
-* **Código Fuente:** Carpeta ["CODIGO Y SIMULACIONES"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/https://github.com/G-Corzo/DetectorNivelAgua/tree/main/CODIGO%20Y%20SIMULACIONES), ver guia de descarga y asambleaje en carpeta ["DOCUMENTACION"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION)
-* **Esquemáticos y Material Extra:** [Enlace a los esquemáticos y material que complemente la wiki][cite: 1].
+* **Código Fuente:** Carpeta ["CODIGO Y SIMULACIONES"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/https://github.com/G-Corzo/DetectorNivelAgua/tree/main/CODIGO%20Y%20SIMULACIONES), ver guia de descarga para ejecutar el dispositivo
+* **Esquemáticos y Material Extra:** Carpeta ["DOCUMENTACION"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION), todos los componentes tienen sus esquematicos presentes, y se tiene una guia de asambleaje para el dispositivo
 * **Video Demostrativo:** [Enlace al video explicativo (máximo 5 minutos) de la validación del prototipo funcional. Todos los miembros aportaron y aparecen con cámara encendida][cite: 1].
-* **Acceso a la Wiki:** Esta Wiki está alojada en GitHub y se ha compartido el acceso a @aneltranp[cite: 1].
+* **Acceso a la Wiki:** Esta Wiki está alojada en GitHub y se encuentra de estado de acceso publico.
