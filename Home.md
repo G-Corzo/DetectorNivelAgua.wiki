@@ -44,25 +44,31 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 
 ---
 
-## 4. Simulación y Configuración Experimental (Wokwi)
-* **Plataforma de Simulación:** Se utiliza la plataforma Wokwi (u otro simulador recomendado) para la fase de diseño y validación del circuito[cite: 1].
-* **Configuración:** [Describir aquí cómo se configuraron los sensores de medición de nivel/caudal y variables meteorológicas en el simulador y la integración de la lógica de fusión][cite: 1].
+##  ⚙️ 4. Simulación y Configuración Experimental (Wokwi) ⚙️
+### Plataforma de Simulación
+* Se utiliza la plataforma Wokwi (u otro simulador recomendado) para la fase de diseño y validación del circuito[cite: 1].
+### Configuración
+* [Describir aquí cómo se configuraron los sensores de medición de nivel/caudal y variables meteorológicas en el simulador y la integración de la lógica de fusión][cite: 1].
 
 ---
 
-## 5. Resultados, Análisis y Protocolo de Pruebas
-* **Resultados y Análisis:** [Documentar el comportamiento de las señales, la integración en tiempo real y la precisión de la detección de eventos críticos][cite: 1].
-* **Protocolo de Pruebas:** [Insertar tabla de autoevaluación del protocolo de pruebas, verificando la activación in situ ante diferentes niveles simulados de calor y descenso de agua][cite: 1].
+## 📋 5. Resultados, Análisis y Protocolo de Pruebas 📋
+### Resultados y Análisis
+* [Documentar el comportamiento de las señales, la integración en tiempo real y la precisión de la detección de eventos críticos][cite: 1].
+### Protocolo de Pruebas
+* [Insertar tabla de autoevaluación del protocolo de pruebas, verificando la activación in situ ante diferentes niveles simulados de calor y descenso de agua][cite: 1].
 
 ---
 
-## 6. Gestión del Proyecto y Roles del Equipo
-* **Herramienta de Gestión:** [Enlace a tableros de Jira, Trello o Planner utilizados para dejar evidencia del trabajo][cite: 1].
-* **Roles y Contribuciones:** Se presenta de forma clara el rol, actividades y contribuciones de cada uno de los miembros del equipo (Samuel Borda Munevar, Juan Jose Gomez Saavedra, Gabriel Alejandro Corzo Fernandez) en la solución alcanzada[cite: 1].
+## 👤 6. Gestión del Proyecto y Roles del Equipo 👤
+### Herramienta de Gestión
+* [Enlace a tableros de Jira, Trello o Planner utilizados para dejar evidencia del trabajo][cite: 1].
+### Roles y Contribuciones
+Se presenta de forma clara el rol, actividades y contribuciones de cada uno de los miembros del equipo (Samuel Borda Munevar, Juan Jose Gomez Saavedra, Gabriel Alejandro Corzo Fernandez) en la solución alcanzada[cite: 1].
 
 ---
 
-## 7. Uso de Inteligencia Artificial
+## 🤖 7. Uso de Inteligencia Artificial 🤖
 > *Nota: Esta sección detalla el uso de herramientas de IA (Gemini, ChatGPT, Claude, etc.) para el desarrollo del reto, en cumplimiento con las directrices del proyecto[cite: 1].*
 
 1. **IA Consultada:** [Indicar qué IA se utilizó][cite: 1].
@@ -71,15 +77,19 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 
 ---
 
-## 8. Conclusiones y Trabajo Futuro
-* **Conclusiones:** [Redactar las conclusiones principales sobre el desempeño del prototipo in situ][cite: 1].
-* **Retos Presentados:** [Describir los desafíos técnicos o lógicos durante el desarrollo del proyecto][cite: 1].
-* **Trabajo Futuro:** [Describir las posibles expansiones del proyecto][cite: 1].
-* **Referencias:** [Incluir aquí la bibliografía utilizada][cite: 1].
+## 🔜 8. Conclusiones y Trabajo Futuro 🔜
+### Conclusiones
+* [Redactar las conclusiones principales sobre el desempeño del prototipo in situ][cite: 1].
+### Retos Presentados
+* [Describir los desafíos técnicos o lógicos durante el desarrollo del proyecto][cite: 1].
+### Trabajo Futuro
+* [Describir las posibles expansiones del proyecto][cite: 1].
+### Referencias
+* [Incluir aquí la bibliografía utilizada][cite: 1].
 
 ---
 
-## 9. Anexos y Enlaces
+## 📜 9. Anexos y Enlaces 📜
 * **Código Fuente:** Carpeta ["CODIGO Y SIMULACIONES"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/https://github.com/G-Corzo/DetectorNivelAgua/tree/main/CODIGO%20Y%20SIMULACIONES), ver guia de descarga para ejecutar el dispositivo
 * **Esquemáticos y Material Extra:** Carpeta ["DOCUMENTACION"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION), todos los componentes tienen sus esquematicos presentes, y se tiene una guia de asambleaje para el dispositivo
 * **Video Demostrativo:** [Enlace al video explicativo (máximo 5 minutos) de la validación del prototipo funcional. Todos los miembros aportaron y aparecen con cámara encendida][cite: 1].
