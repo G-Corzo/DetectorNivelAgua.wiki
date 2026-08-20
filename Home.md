@@ -28,10 +28,12 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 ##  🌎 1. Contextualización y Motivación 🌎
 ### Contexto Climático 
 * La confirmación oficial del inicio anticipado del Fenómeno de El Niño ha extremado drásticamente las vulnerabilidades ambientales, climáticas e hidrológicas en la región de la Sabana de Bogotá y el departamento de Cundinamarca[cite: 1].
-* **Justificación:** Existe una falta de herramientas comunitarias locales que crucen variables atmosféricas y niveles hidráulicos de forma simultánea[cite: 1]. Se requiere con urgencia una infraestructura de vigilancia distribuida basada en sistemas de monitoreo IoT como estrategia complementaria a las redes institucionales[cite: 1].
-* **Pregunta Guía:** ¿Cómo diseñar un sistema IoT que mida y analice en tiempo real el nivel y/o caudal del agua, la evaporación potencial y variables meteorológicas (radiación solar, temperatura, humedad y presión atmosférica) en la región Sabana Centro (Cundinamarca), que combine múltiples señales ambientales críticas mediante lógica de fusión para generar alertas válidas y emita alertas tempranas in situ a las autoridades locales de manera efectiva, sin el uso de redes de comunicación convencionales?[cite: 1]
+### Justificación 
+* Existe una falta de herramientas comunitarias locales que crucen variables atmosféricas y niveles hidráulicos de forma simultánea[cite: 1]. Se requiere con urgencia una infraestructura de vigilancia distribuida basada en sistemas de monitoreo IoT como estrategia complementaria a las redes institucionales[cite: 1].
+### Pregunta Guía 
+* ¿Cómo diseñar un sistema IoT que mida y analice en tiempo real el nivel y/o caudal del agua, la evaporación potencial y variables meteorológicas (radiación solar, temperatura, humedad y presión atmosférica) en la región Sabana Centro (Cundinamarca), que combine múltiples señales ambientales críticas mediante lógica de fusión para generar alertas válidas y emita alertas tempranas in situ a las autoridades locales de manera efectiva, sin el uso de redes de comunicación convencionales?[cite: 1]
 
-## 2. Requisitos y Restricciones de Diseño
+## 🏁 2. Requisitos y Restricciones de Diseño 🏁
 * **Restricciones de Hardware:** Emplear un microcontrolador como sistema embebido (e.g., ESP32, Arduino, Intel Galileo)[cite: 1]. NO se permite el uso de Raspberry Pi[cite: 1].
 * **Notificación “in situ”:** Debe incluir una alarma física y visualización de variables en tiempo real sin el uso de una red de comunicaciones ni tecnologías físicas de comunicaciones[cite: 1].
 * **Matriz de Diseño:** Se deben identificar y documentar restricciones técnicas, económicas, regulatorias, de espacio, escalabilidad y temporales[cite: 1].
