@@ -26,7 +26,8 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 ---
 
 ##  🌎 1. Contextualización y Motivación 🌎
-### **Contexto Climático:** La confirmación oficial del inicio anticipado del Fenómeno de El Niño ha extremado drásticamente las vulnerabilidades ambientales, climáticas e hidrológicas en la región de la Sabana de Bogotá y el departamento de Cundinamarca[cite: 1].
+### Contexto Climático 
+* La confirmación oficial del inicio anticipado del Fenómeno de El Niño ha extremado drásticamente las vulnerabilidades ambientales, climáticas e hidrológicas en la región de la Sabana de Bogotá y el departamento de Cundinamarca[cite: 1].
 * **Justificación:** Existe una falta de herramientas comunitarias locales que crucen variables atmosféricas y niveles hidráulicos de forma simultánea[cite: 1]. Se requiere con urgencia una infraestructura de vigilancia distribuida basada en sistemas de monitoreo IoT como estrategia complementaria a las redes institucionales[cite: 1].
 * **Pregunta Guía:** ¿Cómo diseñar un sistema IoT que mida y analice en tiempo real el nivel y/o caudal del agua, la evaporación potencial y variables meteorológicas (radiación solar, temperatura, humedad y presión atmosférica) en la región Sabana Centro (Cundinamarca), que combine múltiples señales ambientales críticas mediante lógica de fusión para generar alertas válidas y emita alertas tempranas in situ a las autoridades locales de manera efectiva, sin el uso de redes de comunicación convencionales?[cite: 1]
 
