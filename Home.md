@@ -29,13 +29,15 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 
 ---
 
-## 3. Arquitectura del Sistema y Diseño Teórico
-* **Diagrama de Arquitectura:** [Insertar aquí el diagrama de bloques (hardware y software)][cite: 1].
-* **Diseño Teórico Modular:** 
-  * Criterios de diseño establecidos[cite: 1].
-  * Diagramas de UML de la solución y de cada módulo software desarrollado[cite: 1].
-  * Esquemáticos de hardware diseñados[cite: 1].
-* **Estándares y Viabilidad:** Estándares de diseño de ingeniería aplicados y modelo de negocio propuesto[cite: 1].
+## 🏗️ 3. Arquitectura del Sistema y Diseño Teórico 🏗️
+### Diagrama de Arquitectura
+[Insertar aquí el diagrama de bloques (hardware y software)][cite: 1].
+### Diseño Teórico Modular 
+* Criterios de diseño establecidos[cite: 1].
+* Diagramas de UML de la solución y de cada módulo software desarrollado[cite: 1].
+* Esquemáticos de hardware diseñados[cite: 1].
+### Estándares y Viabilidad
+* Estándares de diseño de ingeniería aplicados y modelo de negocio propuesto[cite: 1].
 
 ---
 
