@@ -12,19 +12,6 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 
 ---
 
-## 📍 Navegación de la Wiki 📍
-- [1. Contextualización y Motivación](#1-contextualización-y-motivación)
-- [2. Requisitos y Restricciones de Diseño](#2-requisitos-y-restricciones-de-diseño)
-- [3. Arquitectura del Sistema y Diseño Teórico](#3-arquitectura-del-sistema-y-diseño-teórico)
-- [4. Simulación y Configuración Experimental (Wokwi)](#4-simulación-y-configuración-experimental-wokwi)
-- [5. Resultados, Análisis y Protocolo de Pruebas](#5-resultados-análisis-y-protocolo-de-pruebas)
-- [6. Gestión del Proyecto y Roles del Equipo](#6-gestión-del-proyecto-y-roles-del-equipo)
-- [7. Uso de Inteligencia Artificial](#7-uso-de-inteligencia-artificial)
-- [8. Conclusiones y Trabajo Futuro](#8-conclusiones-y-trabajo-futuro)
-- [9. Anexos y Enlaces](#9-anexos-y-enlaces)
-
----
-
 ##  🌎 1. Contextualización y Motivación 🌎
 ### Contexto Climático 
 * La confirmación oficial del inicio anticipado del Fenómeno de El Niño ha extremado drásticamente las vulnerabilidades ambientales, climáticas e hidrológicas en la región de la Sabana de Bogotá y el departamento de Cundinamarca[cite: 1].
