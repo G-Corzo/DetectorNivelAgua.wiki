@@ -14,41 +14,46 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 
 ##  🌎 1. Contextualización y Motivación 🌎
 ### Contexto Climático 
-* La confirmación oficial del inicio anticipado del Fenómeno de El Niño ha extremado drásticamente las vulnerabilidades ambientales, climáticas e hidrológicas en la región de la Sabana de Bogotá y el departamento de Cundinamarca[cite: 1].
+* La confirmación oficial del inicio anticipado del Fenómeno de El Niño ha extremado drásticamente las vulnerabilidades ambientales y climaticas de todas las regiones del mundo, generando varias sequias y desbordamiendo de cuerpos de agua por nuevos rangos extremos de rocio; aunque Colombia aun no ha declarado oficialmente de estar debajo de los efectos de El Niño, el concenso general de la poblacion es que se encuentra en efecto, incluso si es un efecto leve.
 ### Justificación 
-* Existe una falta de herramientas comunitarias locales que crucen variables atmosféricas y niveles hidráulicos de forma simultánea[cite: 1]. Se requiere con urgencia una infraestructura de vigilancia distribuida basada en sistemas de monitoreo IoT como estrategia complementaria a las redes institucionales[cite: 1].
+* Existe una falta de herramientas comunicantes de informacion tanto de un cuerpo de agua como el entorno alrededor de este; no solo esto, pero existe una necesidad de un despliegue rapido, sencillo y economico para las comunidades involucradas, que funcione en varios entornos no estables / caoticos o que no se pueden evaluar en un tiempo razonable.
 ### Pregunta Guía 
-* ¿Cómo diseñar un sistema IoT que mida y analice en tiempo real el nivel y/o caudal del agua, la evaporación potencial y variables meteorológicas (radiación solar, temperatura, humedad y presión atmosférica) en la región Sabana Centro (Cundinamarca), que combine múltiples señales ambientales críticas mediante lógica de fusión para generar alertas válidas y emita alertas tempranas in situ a las autoridades locales de manera efectiva, sin el uso de redes de comunicación convencionales?[cite: 1]
+* ¿Cómo diseñar un sistema IoT que mida y analice en tiempo real el nivel del agua, la evaporación potencial y variables meteorológicas locales en la región Sabana Centro (Cundinamarca), que combine múltiples señales ambientales críticas mediante lógica de fusión para generar alertas válidas y emita alertas tempranas In-Site a las autoridades locales de manera efectiva, sin el uso de redes de comunicación convencionales?
 
 ---
 
 ## 🏁 2. Requisitos y Restricciones de Diseño 🏁
 ### Restricciones de Hardware
-* Emplear un microcontrolador como sistema embebido (e.g., ESP32, Arduino, Intel Galileo)[cite: 1]. NO se permite el uso de Raspberry Pi[cite: 1].
+* La unica restriccion presente para el proyecto es la utilizacion de un microcontrolador embebido en el dispositivo final desarrollado, inmediatamente descartando el uso de un Raspberry Pi, debido a su precio por unidad individual.
 ### Notificación In-Site
-* Debe incluir una alarma física y visualización de variables en tiempo real sin el uso de una red de comunicaciones ni tecnologías físicas de comunicaciones[cite: 1].
+* Debe incluir una alarma física configurada para notificar sobre metricas fuera de sus valores de rango normales / esperados. La comunicacion de esta puede ser por cualquier medio (visual, auditiva, etc), pero no puede utilizar redes de comunicaciones externas a las conexiones de sensores y accionadores presentes en el dispositivo, es decir, nada digital.
 ### Matriz de Diseño
-* Se deben identificar y documentar restricciones técnicas, económicas, regulatorias, de espacio, escalabilidad y temporales[cite: 1].
+* Las restricciones por las cuales se genera la matriz de diseño del proyecto dependen de:
+* *Tecnicas*: El codigo final del dispositivo debe ser facil de desplegar, ligero para correr eficientemente en el dispositivo elegido, y facil de modificar para establecer nuevos niveles de alerta o nueva informacion a ser comunicada.
+* *Economicas*: Se debe tener los costos de desarrollo y despliegue como la segunda prioridad debajo de funcionalidad, ya que el dispositivo debe funcionar en partes remotas y en pueblos con presupuestos pequeños, junto a considerar el tamaño del equipo de desarrollo. Junto a esto, se debe tener en cuenta para la escalabidad de el sistema, como tener varios puntos de despliegue en el mismo cuerpo de agua, o monitoreos de multiples cuerpos simultaneos.
 
 ---
 
 ## 🏗️ 3. Arquitectura del Sistema y Diseño Teórico 🏗️
 ### Diagrama de Arquitectura
-[Insertar aquí el diagrama de bloques (hardware y software)][cite: 1].
+[Imagen de Diagrama de Arquitectura](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaArquitectura.png)
 ### Diseño Teórico Modular 
-* Criterios de diseño establecidos[cite: 1].
-* Diagramas de UML de la solución y de cada módulo software desarrollado[cite: 1].
-* Esquemáticos de hardware diseñados[cite: 1].
+**Criterios de Diseño:**
+* ***Funcional***: El modelo debe cumplir con todos los requerimientos de funcionalidad propuestos, no se debe omitir ninguna parte para el beneficio de todos los involucrados.
+* **Compacto**: El modelo debe ser compacto para obtener los mejores beneficios de utilizar un microcontrolador embedido.
+* **Economico**: El modelo debe ser facil de financiar y producir en masa, tanto para el beneficio del equipo de desarrollo como para el beneficio de las entidades buscando implementar el modelo a su funcionamiento diario.
+* Los diagramas de la solucion propuesta se encuentran [en la carpeta de documentacion](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaUML.png)
 ### Estándares y Viabilidad
-* Estándares de diseño de ingeniería aplicados y modelo de negocio propuesto[cite: 1].
+* No se aplicaron ningun estandard normalmente implementado para estos proyectos (IEEE), debido a la naturaleza del problema resuelto y el equipo de trabajo; el problema es altamente variable, y el equipo esta desarrollando el proyecto con tiempo y recursos altamente limitados, limitando los estandares a seguir
+* La viabilidad del diseño propuesto es alta, su fabicracion compone de componentes baratos y faciles de conectar, no sacrifica funcionalidad y es extremadamente compacto.
 
 ---
 
 ##  ⚙️ 4. Simulación y Configuración Experimental (Wokwi) ⚙️
 ### Plataforma de Simulación
-* Se utiliza la plataforma Wokwi (u otro simulador recomendado) para la fase de diseño y validación del circuito[cite: 1].
+* Se utilizo la plataforma Wokwi para la fase de simulaciones y validacion del funcionamiento teorico del circuito, otorgando una plataforma de seguridad para empezar con el desarrollo fisico del dispositivo. Las simulaciones, junto al codigo del proyecto, queda en la carpeta de "[CODIGO Y SIMULACIONES](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/CODIGO%20Y%20SIMULACIONES)"
 ### Configuración
-* [Describir aquí cómo se configuraron los sensores de medición de nivel/caudal y variables meteorológicas en el simulador y la integración de la lógica de fusión][cite: 1].
+* Se configuro mediante el codigo dentro del ESP32, donde automaticamente hace toda la traduccion de voltajes, procesamiento de datos obtenidos, y activaciones de actuadores externos, en nuestro caso, alarmas fisicas. Los valores de activacion del dispositivo actualmente son placeholders, y modificables solo por codigo.
 
 ---
 
