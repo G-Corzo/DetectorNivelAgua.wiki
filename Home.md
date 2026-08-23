@@ -42,7 +42,7 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 * ***Funcional***: El modelo debe cumplir con todos los requerimientos de funcionalidad propuestos, no se debe omitir ninguna parte para el beneficio de todos los involucrados.
 * **Compacto**: El modelo debe ser compacto para obtener los mejores beneficios de utilizar un microcontrolador embedido.
 * **Economico**: El modelo debe ser facil de financiar y producir en masa, tanto para el beneficio del equipo de desarrollo como para el beneficio de las entidades buscando implementar el modelo a su funcionamiento diario.
-* Los diagramas de la solucion propuesta se encuentran [en la carpeta de documentacion](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaUML.png)
+* Los diagramas de la solucion propuesta se encuentran en la carpeta de "DOCUMENTACION", accesible por [este hipervinculo](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaUML.png)
 ### Estándares y Viabilidad
 * No se aplicaron ningun estandard normalmente implementado para estos proyectos (IEEE), debido a la naturaleza del problema resuelto y el equipo de trabajo; el problema es altamente variable, y el equipo esta desarrollando el proyecto con tiempo y recursos altamente limitados, limitando los estandares a seguir
 * La viabilidad del diseño propuesto es alta, su fabicracion compone de componentes baratos y faciles de conectar, no sacrifica funcionalidad y es extremadamente compacto.
