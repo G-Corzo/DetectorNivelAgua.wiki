@@ -59,7 +59,9 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 
 ## 📋 5. Resultados, Análisis y Protocolo de Pruebas 📋
 ### Resultados y Análisis
-* [Documentar el comportamiento de las señales, la integración en tiempo real y la precisión de la detección de eventos críticos][cite: 1].
+* **Integracion**: La integracion de los componentes del dispositivo resultaron faciles, con la mayoria de los componentes requiriendo modificacion / configuracion minima, y funcionando correctamente durante la primera prueba. El unico problema presentado fue la falla de la pantalla LCD integrada, requeriendo la integracion de un LCD externo para mostrar la informacion relevante.
+* **Precision**: Todos los componentes presentaron precision en la toma y envio de datos; tanto la precision de las metricas medidas, como el tiempo de respuesta y variabilidad.
+* **Comportamiento**: El sistema se comporta igual a como fue diseñado, sin ninguna irregularidad de comportamiento detectada durante las pruebas.
 ### Protocolo de Pruebas
 * [Insertar tabla de autoevaluación del protocolo de pruebas, verificando la activación in situ ante diferentes niveles simulados de calor y descenso de agua][cite: 1].
 
