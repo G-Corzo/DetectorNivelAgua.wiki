@@ -2,8 +2,7 @@
 
 > **Asignatura:** Internet de las Cosas | **Universidad de La Sabana**  
 > **Integrantes:** Samuel Borda Munevar, Juan Jose Gomez Saavedra, Gabriel Alejandro Corzo Fernandez  
-> **Gestión de Proyecto:** [Enlace a Jira/Trello/Planner]  
-> **Video Demostrativo:** [Enlace al Video en MS Teams / Stream]
+> **Video Demostrativo:** [Video Demostrativo](https://youtube.com/shorts/FRAsdHraj_Y)
 
 ---
 
