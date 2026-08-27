@@ -74,8 +74,6 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 * **Samuel Borda**: Asamblaje y testing del prototipo inicial
 * **Juan Jose Saavedra**: Desarollo del codigo de simulacion y codigo del prototipo inicial
 * **Gabriel Corzo**: Ideacion inicial, compra de materiales del prototipado y documentacion del dispositi
-Se presenta de forma clara el rol, actividades y contribuciones de cada uno de los miembros del equipo (Samuel Borda Munevar, Juan Jose Gomez Saavedra, Gabriel Alejandro Corzo Fernandez) en la solución alcanzada[cite: 1].
-
 ---
 
 ## 🤖 7. Uso de Inteligencia Artificial 🤖
