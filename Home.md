@@ -63,41 +63,41 @@ Este documento describe un prototipo funcional de un sistema IoT de bajo costo d
 * **Precision**: Todos los componentes presentaron precision en la toma y envio de datos; tanto la precision de las metricas medidas, como el tiempo de respuesta y variabilidad.
 * **Comportamiento**: El sistema se comporta igual a como fue diseñado, sin ninguna irregularidad de comportamiento detectada durante las pruebas.
 ### Protocolo de Pruebas
-* [Insertar tabla de autoevaluación del protocolo de pruebas, verificando la activación in situ ante diferentes niveles simulados de calor y descenso de agua][cite: 1].
+* Para la realizacion de pruebas, se acerco gradualmente al cuerpo de agua simulado, viendo la respuesta del sistema supuesta contra la respuesta del sistema en practica.
 
 ---
 
 ## 👤 6. Gestión del Proyecto y Roles del Equipo 👤
 ### Herramienta de Gestión
-* [Enlace a tableros de Jira, Trello o Planner utilizados para dejar evidencia del trabajo][cite: 1].
+* No se utilizo ninguna herramienta dedicada de gestion; solo se utilizo WhatsApp para la toma de decisiones del equipo de desarrollo.
 ### Roles y Contribuciones
+* **Samuel Borda**: Asamblaje y testing del prototipo inicial
+* **Juan Jose Saavedra**: Desarollo del codigo de simulacion y codigo del prototipo inicial
+* **Gabriel Corzo**: Ideacion inicial, compra de materiales del prototipado y documentacion del dispositi
 Se presenta de forma clara el rol, actividades y contribuciones de cada uno de los miembros del equipo (Samuel Borda Munevar, Juan Jose Gomez Saavedra, Gabriel Alejandro Corzo Fernandez) en la solución alcanzada[cite: 1].
 
 ---
 
 ## 🤖 7. Uso de Inteligencia Artificial 🤖
-> *Nota: Esta sección detalla el uso de herramientas de IA (Gemini, ChatGPT, Claude, etc.) para el desarrollo del reto, en cumplimiento con las directrices del proyecto[cite: 1].*
 
-1. **IA Consultada:** [Indicar qué IA se utilizó][cite: 1].
-2. **Registro de Prompts:** [Compartir el enlace de conversión con el asistente de IA o transcribir las preguntas o instrucciones exactas enviadas para obtener asistencia técnica/teórica o redactar esta Wiki][cite: 1].
-3. **Validación:** [Explicar brevemente cómo el equipo validó la veracidad de la respuesta proporcionada por la IA y cómo se aplicó específicamente a la solución][cite: 1].
+1. **IA Consultada:** Google Gemini Pro 3.1
+2. **Registro de Prompts:** "Este es un diagrama de un dispositivo detector del nivel del agua y otras variables ambientales, necesito que generes un diagrama de arquitectura en formato de codigo para ser pegado en LucidChart" -> "Ahora, necesito lo mismo para un diagrama en formato UML"
+3. **Validación:** Se verifico que todas las conexiones de los componentes coincidieran con las conexiones de la simulacion; ya que no se proporciono el codigo del programa a la IA, se reemplazo el nombre de las funciones y variables manualmente dentro del diagrama de UML.
 
 ---
 
 ## 🔜 8. Conclusiones y Trabajo Futuro 🔜
 ### Conclusiones
-* [Redactar las conclusiones principales sobre el desempeño del prototipo in situ][cite: 1].
+* El prototipo trajo resultados satisfactorios que cumplieron con los criterios de los objetivos establecidos de manera econommica, eficiente y facil para los involucrados, sin gran cantidad de errores o comportamientos inesperados. Es decir, el prototipo funciono bien, y como se esperaba. El equipo demostro capacidad organizacional y independiente al desarollar su rol asignado sin problema o complicacion mayor.
 ### Retos Presentados
-* [Describir los desafíos técnicos o lógicos durante el desarrollo del proyecto][cite: 1].
+* El mayor reto de los dos presentados durante el desarrollo fue la **compra y entrega de componentes**. Debido a que la mayoria de tiendas electronicas y mayoria de integrantes de grupo quedan extremadamente lejos uno del otro, se tuvo que hacer varios tiempos de reunion establecidos para poder entregar los materiales necesitados al resto de los integrantes.
 ### Trabajo Futuro
-* [Describir las posibles expansiones del proyecto][cite: 1].
-### Referencias
-* [Incluir aquí la bibliografía utilizada][cite: 1].
+* Se tiene como trabajo futuro planteado la conectividad del dispositivo por fuera de su entorno fisico, con la conexion de un servidor en la nube y usuarios que puedan configurar el dispositivo remotamente.
 
 ---
 
 ## 📜 9. Anexos y Enlaces 📜
 * **Código Fuente:** Carpeta ["CODIGO Y SIMULACIONES"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/https://github.com/G-Corzo/DetectorNivelAgua/tree/main/CODIGO%20Y%20SIMULACIONES), ver guia de descarga para ejecutar el dispositivo
 * **Esquemáticos y Material Extra:** Carpeta ["DOCUMENTACION"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION), todos los componentes tienen sus esquematicos presentes, y se tiene una guia de asambleaje para el dispositivo
-* **Video Demostrativo:** [Enlace al video explicativo (máximo 5 minutos) de la validación del prototipo funcional. Todos los miembros aportaron y aparecen con cámara encendida][cite: 1].
+* **Video Demostrativo:** [Video demostrativo del sistema en funcionamiento](https://youtube.com/shorts/FRAsdHraj_Y)
 * **Acceso a la Wiki:** Esta Wiki está alojada en GitHub y se encuentra en estado de acceso publico.
