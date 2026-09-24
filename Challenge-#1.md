@@ -1,3 +1,5 @@
+> Para acceder a la pagina del Challenge #2, haz click [**aqui**](https://github.com/G-Corzo/DetectorNivelAgua/wiki/Challenge-%232)
+
 # Monitoreo IoT para la Gestión del Agua en Sabana Centro (Challenge #1)
 
 > **Asignatura:** Internet de las Cosas | **Universidad de La Sabana**  
