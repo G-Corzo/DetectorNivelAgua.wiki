@@ -4,4 +4,6 @@
 > **Integrantes**: Samuel Borda Munevar, Juan Jose Gomez Saavedra, Gabriel Alejandro Corzo Fernandez
 > **Video Demonstrativo**: WIP
 
+---
+
 ## Resumen Ejecutivo
