@@ -7,3 +7,4 @@
 ---
 
 ## Resumen Ejecutivo
+Esta nueva entrega viene con el proposito de mejorar el dispositivo mediante fallas encontradas durante las pruebas y evaluacion de este en el Challenge #1. Junto a esto, se busca la implementacion de conexiones con el dispositivo ESP32 con un servidor embebido, incluyendo su seguridad de acceso, reporte de datos historicos relevantes, despliegue inicial, desarrollo de pruebas categoricamente relevantes, y aseguracion fisica.
