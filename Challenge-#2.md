@@ -28,15 +28,23 @@ Debido a los problemas identificados durante la evaluacion del Challenge #1, jun
 ## 🧰 2. Solucion Propuesta 🧰
 
 ### Restricciones de Diseño
-* **Economicas**: El precio por unidad operativa es la prioridad principal para ser una opcion viable para la region de foco; no debe sacrificar funcionalidad basica, pero puede admitir un margen de precision menor
-* **Espaciales**: El lugar de despliegue va a ser el **embalse de Tomine**; la estructura fisica de la unidad debe estar diseñada para sostenerse y seguir funcionamiento durante eventos climaticos en esa ubicacion
-* **Escalables**: La unidad debe ser pequeña, y en simultaneo facil de instalar en la ubicacion de interes
-* **Tecnicas**: Cada unidad debe tener la capacidad de mantener un servidor embebido y conectarse con otros dispositivos de interes permitidos; debe hacer esto mientras se mantiene funcionamiento mediante una bateria
+* **Economicas**: El precio por unidad operativa es la prioridad principal para ser una opcion viable para la region de foco; no debe sacrificar funcionalidad basica, pero puede admitir un margen de precision menor.
+* **Espaciales**: El lugar de despliegue va a ser el **embalse de Tomine**; la estructura fisica de la unidad debe estar diseñada para sostenerse y seguir funcionamiento durante eventos climaticos en esa ubicacion.
+* **Escalables**: La unidad debe ser pequeña, y en simultaneo facil de instalar en la ubicacion de interes.
+* **Tecnicas**: Cada unidad debe tener la capacidad de mantener un servidor embebido y conectarse con otros dispositivos de interes permitidos; debe hacer esto mientras se mantiene funcionamiento mediante una bateria.
 
 ### Arquitectura Propuesta
 La arquitectura propuesta sigue la misma dinamica general del diseño anterior; mismas conexiones de hardware, con unas adicionales debido a componentes nuevos. Junto a eso, se diseño la estructura del software de manera que tenga funcionalidad completa pero sin uso excesivo energetico por parte del ESP32.
 
 * Diagrama Bloques Hardware
-* Diagrama Bloques Software>
+* Diagrama Bloques Software
 > WIP, agregar links despues
 
+### Desarrollo Teorico Modular
+* **Criterios de Diseño:** Los criterios de diseño se enfocan en 4 aspectos especificos, y son la primera prioridad al hacer una modificacion:
+** **Costos:** El precio unitario de cada dispositivo fabricado debe ser lo mas bajo posible, y su precio de mantenimiento/reemplazo debe concordar con esa dinamica; las areas donde se piensan implementar no pueden soportar el presupuesto de sistemas avanzados y mantenimiento constante que viene con estos, mucho menos para despliegues en varios puntos simultaneos.
+** **Efectividad:** El dispositivvo debe captar toda la informacion relevante con precision y frecuencia suficiente para permitir una respuesta rapida e informada sobre situaciones de sequia o de inundacion.
+** **Resistencia en el Tiempo:** El diseño debe resistir los factores ambientales de la ubicacion durante tiempos prolongados, sin monitoreo constante, ni una alimentacion de poder constante, funcionando mediante cargas de bateria pequeñas
+** **Tamaño:** El dispositivo debe ser lo mas pequeño posible al diseñar, para facilitar la facilidad de construccion, instalacion y transportacion entre ubicaciones de despliegue.
+
+* **Diagramas UML:** Describen tanto el diseño como el funcionamiento de los componentes. Recuerda que el data-sheet de cada componente se encuentra dentro del repositorio, en la carpeta de DOCUMENTACION
