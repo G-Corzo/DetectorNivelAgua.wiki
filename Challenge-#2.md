@@ -53,3 +53,4 @@ La arquitectura propuesta sigue la misma dinamica general del diseño anterior; 
   * Diagrama del HC-SR04
   * Diagrama del DHT22
   * Diagrama del BMP280
+> WIP, agregar imagenes o link a imagen dentro del repositorio
