@@ -48,3 +48,8 @@ La arquitectura propuesta sigue la misma dinamica general del diseño anterior; 
   * **Tamaño:** El dispositivo debe ser lo mas pequeño posible al diseñar, para facilitar la facilidad de construccion, instalacion y transportacion entre ubicaciones de despliegue.
 
 * **Diagramas UML:** Describen tanto el diseño como el funcionamiento de los componentes. Recuerda que el data-sheet de cada componente se encuentra dentro del repositorio, en la carpeta de [DOCUMENTACION](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION)
+  * Diagrama del diseño general
+  * Diagrama del ESP32
+  * Diagrama del HC-SR04
+  * Diagrama del DHT22
+  * Diagrama del BMP280
