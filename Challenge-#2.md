@@ -18,10 +18,10 @@ Los cambios principales identificados de las fallas evaluativas caen dentro de:
 ## 🌎 1. Motivacion y Justificacion 🌎
 
 ### Motivacion
-* Durante la evaluacion inicial del sistema, se identificaron varias areas de desarrollo donde se puede mejorar el resultado para un mejor desempeño del sistema y dispositivo relacionado, evitando menos falsos positivos o falsos negativos. Junto a esto, se identifico una necesidad de enfocar los desarrollos en el area especifica de desarrollo, donde previamente solo se desarrollo con funcionalidad sin tener presente las caracteristicas del sitio a instalar las unidades.
+Durante la evaluacion inicial del sistema, se identificaron varias areas de desarrollo donde se puede mejorar el resultado para un mejor desempeño del sistema y dispositivo relacionado, evitando menos falsos positivos o falsos negativos. Junto a esto, se identifico una necesidad de enfocar los desarrollos en el area especifica de desarrollo, donde previamente solo se desarrollo con funcionalidad sin tener presente las caracteristicas del sitio a instalar las unidades.
 
 ### Justificacion
-* Debido a los problemas identificados durante la evaluacion del Challenge #1, junto a la falta de conexion del dispositivo, solo reportando los datos detectados in-site, se determino que el dispositivo **no puede funcionar sin las correcciones y mejoras propuestas**, a menos de asegurar un mal funcionamiento del sistema, haciendo el objetivo del proyecto nulo.
+Debido a los problemas identificados durante la evaluacion del Challenge #1, junto a la falta de conexion del dispositivo, solo reportando los datos detectados in-site, se determino que el dispositivo **no puede funcionar sin las correcciones y mejoras propuestas**, a menos de asegurar un mal funcionamiento del sistema, haciendo el objetivo del proyecto nulo.
 
 ---
 
@@ -32,4 +32,11 @@ Los cambios principales identificados de las fallas evaluativas caen dentro de:
 * **Espaciales**: El lugar de despliegue va a ser el **embalse de Tomine**; la estructura fisica de la unidad debe estar diseñada para sostenerse y seguir funcionamiento durante eventos climaticos en esa ubicacion
 * **Escalables**: La unidad debe ser pequeña, y en simultaneo facil de instalar en la ubicacion de interes
 * **Tecnicas**: Cada unidad debe tener la capacidad de mantener un servidor embebido y conectarse con otros dispositivos de interes permitidos; debe hacer esto mientras se mantiene funcionamiento mediante una bateria
+
+### Arquitectura Propuesta
+La arquitectura propuesta sigue la misma dinamica general del diseño anterior; mismas conexiones de hardware, con unas adicionales debido a componentes nuevos. Junto a eso, se diseño la estructura del software de manera que tenga funcionalidad completa pero sin uso excesivo energetico por parte del ESP32.
+
+* Diagrama Bloques Hardware
+* Diagrama Bloques Software>
+> WIP, agregar links despues
 
