@@ -36,9 +36,8 @@ Debido a los problemas identificados durante la evaluacion del Challenge #1, jun
 ### Arquitectura Propuesta
 La arquitectura propuesta sigue la misma dinamica general del diseño anterior; mismas conexiones de hardware, con unas adicionales debido a componentes nuevos. Junto a eso, se diseño la estructura del software de manera que tenga funcionalidad completa pero sin uso excesivo energetico por parte del ESP32.
 
-* Diagrama Bloques Hardware
+* [Diagrama Bloques Hardware](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaArquitectura.png)
 * Diagrama Bloques Software
-> WIP, agregar links despues
 
 ### Desarrollo Teorico Modular
 * **Criterios de Diseño:** Los criterios de diseño se enfocan en 4 aspectos especificos, y son la primera prioridad al hacer una modificacion:
@@ -48,9 +47,8 @@ La arquitectura propuesta sigue la misma dinamica general del diseño anterior; 
   * **Tamaño:** El dispositivo debe ser lo mas pequeño posible al diseñar, para facilitar la facilidad de construccion, instalacion y transportacion entre ubicaciones de despliegue.
 
 * **Diagramas UML:** Describen tanto el diseño como el funcionamiento de los componentes. Recuerda que el data-sheet de cada componente se encuentra dentro del repositorio, en la carpeta de [DOCUMENTACION](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION)
-  * Diagrama del diseño general
-  * Diagrama del ESP32
-  * Diagrama del HC-SR04
-  * Diagrama del DHT22
-  * Diagrama del BMP280
-> WIP, agregar imagenes o link a imagen dentro del repositorio
+  * [Diagrama del diseño general](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaUML.png)
+  * [Diagrama del ESP32](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaESP32.png)
+  * [Diagrama del HC-SR04](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaHC-SR04.png)
+  * [Diagrama del DHT22](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaDHT22.png)
+  * [Diagrama del BMP280](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaBMP280.png)
