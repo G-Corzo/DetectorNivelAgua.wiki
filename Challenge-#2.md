@@ -108,7 +108,7 @@ Como se planteo previamente, la implementacion del PCB y cascara 3D del sistema 
 
 ---
 
-## 🤖 6. Desarrollos por IA 🤖
+## 🤖 6. Usos de Inteligencia Artificial 🤖
 
 * Se consulti Gemini Pro 3.1
 * Lo que se pregunto: "Mediante los data-sheets adjuntos, mas el diagrama del circuito adjunto, desarrolla diagramas de formato UML sobre el funcionamiento del sistema y cada uno de los componentes. Desarrolla los diagramas en codigo de Mermaid para pegar dentro de LucidChart.", junto a los anexos de los datasheets presentes en la carpeta [DOCUMENTACION](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION).
