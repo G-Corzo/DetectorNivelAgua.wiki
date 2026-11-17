@@ -31,7 +31,7 @@ Para mejorar la seguridad y el acceso disponible a los usuarios de los dispositi
 La arquitectura propuesta sigue el mismo diseño fisico del diseño anterior; mismas conexiones de hardware, con conexiones modificadas para conectarse a una red foranea, en vez de crear una red propia.
 
 * [Diagrama Bloques Hardware](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaArquitectura.png)
-* Diagrama Bloques Software
+* [Diagrama Bloques Software](https://github.com/G-Corzo/DetectorNivelAgua/blob/main/DOCUMENTACION/DiagramaSoftware.png)
 
 ### Desarrollo Teorico Modular
 * **Criterios de Diseño:** Los criterios de diseño se enfocan en 4 aspectos especificos, y son la primera prioridad al hacer una modificacion:
