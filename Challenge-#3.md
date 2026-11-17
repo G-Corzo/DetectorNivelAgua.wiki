@@ -75,9 +75,8 @@ Para los umbrales de alerta, se dividieron en 3 estados generalizados; actualmen
   * En este estado, se activan el LED rojo, y el buzzer se vuelve continuo. con notificaciones correspondientes a los usuarios conectados al servidor.
 
 ### Pruebas de Robustez
-Dentro del desarrollo de nuestro dispositivo, hay una situacion de consideracion a la cual se le genera una prueba de robustez
+Dentro del desarrollo de nuestro dispositivo, hay una situacion de consideracion a la cual se le genera una prueba de robustez:
 * **Desconexion y Reconexion**: Cualquier dispositivo desconectado debe tener la capacidad de volver a conectarse dentro de un marco de 20 segundos, incluso si esta al borde del rango operacional del dispositivo.
-La seguridad de la conexion ya no se tiene como una consideracion, debido a los protocolos de seguridad nativos de la red de AWS.
 
 ### Repetibilidad y Desempeño
 El sistema debe tener la capacidad de repetir el proceso de recopilacion y reporte de datos de mediciones durante un periodo minimo de 8 horas; el dispositivo debe sostener este funcionamiento a su capacidad completa durante su uso mediante una bateria 3V de 5000mAh, y sobreviviendo el tiempo indicado.
@@ -89,7 +88,7 @@ El desarrollo del proyecto aborda varias mejoras tanto de plantacion del objetiv
 
 ### Retos Presentados
 * **Impresion de PCB y Cascaron 3D**: Aunque el desarrollo de la carcasa y el PCB fueron exitosos, se presentaron complicaciones, debido a que la impresora genero daños a la carcasa, forzando una reimpresión de este.
-* **Desarrollo de Red Neuronal**: Por falta de cercanía y disponibilidad de tiempo del equipo (viviendo en Bogotá y Madrid respectivamente), no se pudieron obtener una gran cantidad de datos de entrenamiento para la red neuronal, haciendo que sus predicciones sean volátiles.
+* **Desarrollo de Red Neuronal**: Por falta de cercanía y disponibilidad de tiempo del equipo (viviendo en Bogotá y Madrid respectivamente), no se pudieron obtener una gran cantidad de datos de entrenamiento para la red neuronal, haciendo que sus predicciones sean volátiles. Por ende, se implementa una conexión con un agente de IA de tipo LLM para el procesamiento de datos.
 
 
 ---
@@ -100,10 +99,6 @@ El desarrollo del proyecto aborda varias mejoras tanto de plantacion del objetiv
 * Se consulto Gemini Pro 3.1
 * Lo que se pregunto: "Mediante los data-sheets adjuntos, mas el diagrama del circuito adjunto, desarrolla diagramas de formato UML sobre el funcionamiento del sistema y cada uno de los componentes. Desarrolla los diagramas en codigo de Mermaid para pegar dentro de LucidChart.", junto a los anexos de los datasheets presentes en la carpeta [DOCUMENTACION](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION).
 * Se verifico mediante el software del programa ya hecho, junto a revisiones manuales de los data-sheets de cada uno de los componentes.
-
-* Se consulto Gemini Flash 3.8
-* Lo que se pregunto: "Como se alberga una red neuronal dentro de una unidad ESP32. y como demuestro sus resultados dentro de un sitio conectado mediante servicios de nube?"
-* Se verifico mediante pruebas locales del modelo
 
 ---
 
