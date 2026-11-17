@@ -2,7 +2,7 @@
 
 > **Asignatura:** Internet de las Cosas | **Universidad de La Sabana**  
 > **Integrantes:** Samuel Borda Munevar, Juan Jose Gomez Saavedra, Gabriel Alejandro Corzo Fernandez  
-> **Video Demostrativo** 
+> **Video Demostrativo**: [Click Aqui](https://youtu.be/wNxU-WQx11g)
 
 ---
 
@@ -24,8 +24,8 @@ Para mejorar la seguridad y el acceso disponible a los usuarios de los dispositi
 ### Restricciones de Diseño
 * **Economicas**: El servicio de nube debe ser de bajo costo o tener servicios para dispositivos pequeños para no incurrir costos altos por servicios no usados a completa capacidad. Junto a eso, cada unidad del dispositivo debe ser economica y con componentes fáciles de obtener.
 * **Espaciales**: El lugar de despliegue va a ser el **embalse de Tomine**; la estructura fisica de la unidad debe estar diseñada para sostenerse y seguir funcionamiento durante eventos climaticos en esa ubicacion.
-* **Escalables**: La unidad debe ser pequeña, y en simultaneo facil de instalar en la ubicacion de interes.
-* **Tecnicas**: Cada unidad debe tener la capacidad de mantener un servidor embebido y conectarse con otros dispositivos de interes permitidos mediante un servicio de nube, con un Gateway generado por un Raspberry Pi; debe hacer esto mientras se mantiene funcionamiento mediante una bateria.
+* **Escalables**: La unidad debe ser pequeña, y en simultaneo facil de instalar en la ubicacion de interes, y la nube debe tener la capacidad para mantener el flujo de datos de varias unidades.
+* **Tecnicas**: Cada unidad debe tener la capacidad de mantener un servidor embebido y conectarse con otros dispositivos de interes permitidos mediante un servicio de nube, con un Gateway generado por un Raspberry Pi.
 
 ### Arquitectura Propuesta
 La arquitectura propuesta sigue el mismo diseño fisico del diseño anterior; mismas conexiones de hardware, con conexiones modificadas para conectarse a una red foranea, en vez de crear una red propia.
@@ -35,9 +35,9 @@ La arquitectura propuesta sigue el mismo diseño fisico del diseño anterior; mi
 
 ### Desarrollo Teorico Modular
 * **Criterios de Diseño:** Los criterios de diseño se enfocan en 4 aspectos especificos, y son la primera prioridad al hacer una modificacion:
-  * **Costos:** El precio unitario de cada dispositivo fabricado debe ser lo mas bajo posible, y su precio de mantenimiento/reemplazo debe concordar con esa dinamica; las areas donde se piensan implementar no pueden soportar el presupuesto de sistemas avanzados y mantenimiento constante que viene con estos, mucho menos para despliegues en varios puntos simultaneos.
-  * **Efectividad:** El dispositivvo debe captar toda la informacion relevante con precision y frecuencia suficiente para permitir una respuesta rapida e informada sobre situaciones de sequia o de inundacion.
-  * **Resistencia en el Tiempo:** El diseño debe resistir los factores ambientales de la ubicacion durante tiempos prolongados, sin monitoreo constante, ni una alimentacion de poder constante, funcionando mediante cargas de bateria pequeñas
+  * **Costos:** El precio unitario de cada dispositivo fabricado debe ser lo mas bajo posible, y su precio de mantenimiento/reemplazo debe concordar con esa dinamica; las areas donde se piensan implementar no pueden soportar el presupuesto de sistemas avanzados y mantenimiento constante que viene con estos, mucho menos para despliegues en varios puntos simultaneos. Esto tambien aplica al proveedor de nube.
+  * **Efectividad:** El dispositivvo debe captar toda la informacion relevante con precision y frecuencia suficiente para permitir una respuesta rapida e informada sobre situaciones de sequia o de inundacion, y la vista dentro de la nube debe ser coherente al comunicar esta informacion.
+  * **Resistencia en el Tiempo:** El diseño debe resistir los factores ambientales de la ubicacion durante tiempos prolongados, sin monitoreo constante, ni una alimentacion de poder constante, funcionando mediante cargas de bateria pequeñas.
   * **Tamaño:** El dispositivo debe ser lo mas pequeño posible al diseñar, para facilitar la facilidad de construccion, instalacion y transportacion entre ubicaciones de despliegue.
 
 * **Diagramas UML:** Describen tanto el diseño como el funcionamiento de los componentes. Recuerda que el data-sheet de cada componente se encuentra dentro del repositorio, en la carpeta de [DOCUMENTACION](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION), y se debe consultar al hacer alguna modificacion al sistema para verificar su correcta modificacion e implementacion.
@@ -76,7 +76,7 @@ Para los umbrales de alerta, se dividieron en 3 estados generalizados; actualmen
 
 ### Pruebas de Robustez
 Dentro del desarrollo de nuestro dispositivo, hay una situacion de consideracion a la cual se le genera una prueba de robustez:
-* **Desconexion y Reconexion**: Cualquier dispositivo desconectado debe tener la capacidad de volver a conectarse dentro de un marco de 20 segundos, incluso si esta al borde del rango operacional del dispositivo.
+* **Desconexion y Reconexion**: Cualquier dispositivo desconectado debe tener la capacidad de volver a conectarse dentro de un marco de 20 segundos, incluso si esta al borde del rango operacional del Gateway.
 
 ### Repetibilidad y Desempeño
 El sistema debe tener la capacidad de repetir el proceso de recopilacion y reporte de datos de mediciones durante un periodo minimo de 8 horas; el dispositivo debe sostener este funcionamiento a su capacidad completa durante su uso mediante una bateria 3V de 5000mAh, y sobreviviendo el tiempo indicado.
@@ -90,20 +90,19 @@ El desarrollo del proyecto aborda varias mejoras tanto de plantacion del objetiv
 * **Impresion de PCB y Cascaron 3D**: Aunque el desarrollo de la carcasa y el PCB fueron exitosos, se presentaron complicaciones, debido a que la impresora genero daños a la carcasa, forzando una reimpresión de este.
 * **Desarrollo de Red Neuronal**: Por falta de cercanía y disponibilidad de tiempo del equipo (viviendo en Bogotá y Madrid respectivamente), no se pudieron obtener una gran cantidad de datos de entrenamiento para la red neuronal, haciendo que sus predicciones sean volátiles. Por ende, se implementa una conexión con un agente de IA de tipo LLM para el procesamiento de datos.
 
-
 ---
-
 
 ## 🤖 5. Usos de Inteligencia Artificial 🤖
 
 * Se consulto Gemini Pro 3.1
 * Lo que se pregunto: "Mediante los data-sheets adjuntos, mas el diagrama del circuito adjunto, desarrolla diagramas de formato UML sobre el funcionamiento del sistema y cada uno de los componentes. Desarrolla los diagramas en codigo de Mermaid para pegar dentro de LucidChart.", junto a los anexos de los datasheets presentes en la carpeta [DOCUMENTACION](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION).
 * Se verifico mediante el software del programa ya hecho, junto a revisiones manuales de los data-sheets de cada uno de los componentes.
+* **Porcentaje de la Wiki desarrollada**: ~2%
 
 ---
 
 ## 📜 7. Anexos y Enlaces 📜
 * **Código Fuente:** Carpeta ["CODIGO Y SIMULACIONES"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/https://github.com/G-Corzo/DetectorNivelAgua/tree/main/CODIGO%20Y%20SIMULACIONES), ver guia de descarga para ejecutar el dispositivo
 * **Esquemáticos y Material Extra:** Carpeta ["DOCUMENTACION"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION), todos los componentes tienen sus esquematicos presentes, y se tiene una guia de asambleaje para el dispositivo
-* **Video Demostrativo:** Video demostrativo del sistema en funcionamiento
+* **Video Demostrativo:** [Video demostrativo del sistema en funcionamiento](https://youtu.be/wNxU-WQx11g)
 * **Acceso a la Wiki:** Esta Wiki está alojada en GitHub y se encuentra en estado de acceso para solo las personas permitidas.
