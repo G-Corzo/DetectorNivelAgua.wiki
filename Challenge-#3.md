@@ -6,7 +6,7 @@
 
 ---
 
-## Resumen Ejecutivo
+## 🌐 1. Resumen Ejecutivo 🌐
 Esta ultima entrega se desarrolla con el proposito principal de mejorar el dispositivo mediante fallas encontradas durante las pruebas y evaluacion de este durante el Challenge #2 para su estado de producto final. Principalmente, se busca la implementacion de conexiones con el dispositivo ESP32 hacia la nube, y la implementacion de una red neuronal predictiva para acciones preventivas prematuras, junto al arreglo de fallas identificadas en el Challenge #2.
 Los cambios principales identificados de las fallas evaluativas caen dentro de:
 * Fallas en el tipo de conexion
