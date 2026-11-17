@@ -49,7 +49,7 @@ La arquitectura propuesta sigue el mismo diseño fisico del diseño anterior; mi
 
 ---
 
-## ⚙️3. Configuracion Experimental.⚙️
+## ⚙️ 3. Configuracion Experimental ⚙️
 Esta seccion consiste de la configuracion y desarrollo de pruebas del dispositivo, junto a sus resultados esperados y desempeño
 
 ### Calibracion de Sensores
@@ -101,7 +101,7 @@ El desarrollo del proyecto aborda varias mejoras tanto de plantacion del objetiv
 
 ---
 
-## 📜 7. Anexos y Enlaces 📜
+## 📜 6. Anexos y Enlaces 📜
 * **Código Fuente:** Carpeta ["CODIGO Y SIMULACIONES"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/https://github.com/G-Corzo/DetectorNivelAgua/tree/main/CODIGO%20Y%20SIMULACIONES), ver guia de descarga para ejecutar el dispositivo
 * **Esquemáticos y Material Extra:** Carpeta ["DOCUMENTACION"](https://github.com/G-Corzo/DetectorNivelAgua/tree/main/DOCUMENTACION), todos los componentes tienen sus esquematicos presentes, y se tiene una guia de asambleaje para el dispositivo
 * **Video Demostrativo:** [Video demostrativo del sistema en funcionamiento](https://youtu.be/wNxU-WQx11g)
